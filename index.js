@@ -7,10 +7,13 @@ import { fileURLToPath } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const ROOT_DIR = path.resolve(__dirname, '..');
-const DATA_DIR = path.join(__dirname, 'data');
+const ROOT_DIR =
+  path.basename(__dirname) === 'server' ? path.resolve(__dirname, '..') : __dirname;
+const DATA_DIR = path.join(ROOT_DIR, 'server', 'data');
 const DIST_DIR = path.join(ROOT_DIR, 'dist');
-const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
+const PUBLIC_DIR = fsSync.existsSync(path.join(ROOT_DIR, 'public'))
+  ? path.join(ROOT_DIR, 'public')
+  : ROOT_DIR;
 
 const PORT = Number(process.env.PORT || 5000);
 

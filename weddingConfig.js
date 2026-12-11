@@ -1,3 +1,9 @@
+import bridePortraitImg from './bride-portrait.jpg';
+import galleryMandapImg from './gallery-mandap.jpg';
+import galleryHaldiMehendiImg from './gallery-haldi-mehendi.jpg';
+import gallerySangeetReceptionImg from './gallery-sangeet-reception.jpg';
+import galleryRitualsImg from './gallery-rituals.jpg';
+
 /**
  * Centralized Editable Configuration for Raj & Vahida's Wedding Invitation.
  * All unknown details (dates, times, venues, story milestones, family names) use
@@ -33,7 +39,7 @@ export const DEFAULT_WEDDING_CONFIG = {
       name: 'Vahida',
       title: 'The Bride',
       subtitle: 'Daughter of [Bride Parents Placeholder]',
-      imageUrl: '/images/bride-portrait.jpg',
+      imageUrl: bridePortraitImg,
       caption:
         'Illustrative AI bridal portrait — replace with Vahida’s personal photograph anytime.',
       badge: 'AI Illustrative Portrait • Editable',
@@ -196,7 +202,7 @@ export const DEFAULT_WEDDING_CONFIG = {
   gallery: [
     {
       id: 'mandap',
-      src: '/images/gallery-mandap.jpg',
+      src: galleryMandapImg,
       title: 'Royal Courtyard Pavilion',
       caption:
         'Illustrative AI Wedding Decor Preview — Twilight palace courtyard draped in ivory silk, burgundy velvet, and marigolds.',
@@ -204,7 +210,7 @@ export const DEFAULT_WEDDING_CONFIG = {
     },
     {
       id: 'haldi-mehendi',
-      src: '/images/gallery-haldi-mehendi.jpg',
+      src: galleryHaldiMehendiImg,
       title: 'Haldi & Mehendi Garden Pavilion',
       caption:
         'Illustrative AI Wedding Decor Preview — Sunlit heritage courtyard with floral jhula swing and brass petal urlis.',
@@ -212,7 +218,7 @@ export const DEFAULT_WEDDING_CONFIG = {
     },
     {
       id: 'sangeet-reception',
-      src: '/images/gallery-sangeet-reception.jpg',
+      src: gallerySangeetReceptionImg,
       title: 'Grand Sangeet & Reception Hall',
       caption:
         'Illustrative AI Wedding Decor Preview — Candlelit royal burgundy arches and cascading floral chandeliers.',
@@ -220,7 +226,7 @@ export const DEFAULT_WEDDING_CONFIG = {
     },
     {
       id: 'rituals',
-      src: '/images/gallery-rituals.jpg',
+      src: galleryRitualsImg,
       title: 'Sacred Wedding Traditions',
       caption:
         'Illustrative AI Wedding Decor Preview — Henna-adorned hands, golden kalire, and glowing brass aarti thali.',

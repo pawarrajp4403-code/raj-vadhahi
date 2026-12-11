@@ -9,8 +9,8 @@ import {
   Loader2,
   Check,
 } from 'lucide-react';
-import { musicEngine } from '../utils/indianMusicEngine';
-import { downloadInvitationPdf } from '../utils/pdfExporter';
+import { musicEngine } from './indianMusicEngine';
+import { downloadInvitationPdf } from './pdfExporter';
 
 export function FloatingControls({ couple, musicConfig }) {
   const [musicOn, setMusicOn] = useState(false);
